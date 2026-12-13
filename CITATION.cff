@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: OpenLaTeX
+message: >-
+  If you use OpenLaTeX, please cite it as below.
+authors:
+  - name: OpenLaTeX contributors
+    given-names: OpenLaTeX contributors
+version: 1.0.0
+date-released: 2026-12-13
+url: https://github.com/openlatex/openlatex
+repository-code: https://github.com/openlatex/openlatex
+license: MIT
+abstract: >-
+  A free, open-source, frontend-only LaTeX editor that runs entirely
+  in the browser: write, compile and download PDFs with no account,
+  no server and no uploads. Includes multi-file projects, templates,
+  live diagnostics, in-browser compiling (latex.js + built-in KaTeX
+  preview) and a Markdown to LaTeX conversion mode.
+keywords:
+  - latex editor
+  - open source
+  - overleaf alternative
+  - markdown to latex
+  - typesetting
