@@ -5,7 +5,7 @@
 No account. No server. No uploads. Your documents never leave your device.
 
 **Repository:** https://github.com/prashantjagtap2909/openlatex
-**Live site:** https://prashantjagtap2909.github.io/openlatex/ (once GitHub Pages is enabled)
+**Live site:** https://prashantjagtap2909.github.io/openlatex/
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg) ![Next.js](https://img.shields.io/badge/Next.js-16-black) ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)
 
