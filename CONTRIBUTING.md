@@ -6,7 +6,7 @@ frontend-only (Next.js, React, TypeScript) - there is no backend to run.
 ## Setup
 
 ```bash
-git clone https://github.com/openlatex/openlatex.git
+git clone https://github.com/prashantjagtap2909/openlatex.git
 cd openlatex
 npm install
 npm run dev        # http://localhost:3000  (opens the editor directly)

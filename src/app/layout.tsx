@@ -3,7 +3,7 @@ import "./globals.css";
 import { Providers } from "@/providers";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://openlatex.example.com"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://prashantjagtap2909.github.io/openlatex"),
   title: { default: "OpenLaTeX - Free Open-Source LaTeX Editor", template: "%s · OpenLaTeX" },
   description:
     "OpenLaTeX is a free, open-source, frontend-only LaTeX editor. Write, compile and download PDFs entirely in your browser - no account, no server, no uploads.",

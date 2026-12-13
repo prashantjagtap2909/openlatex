@@ -15,7 +15,7 @@ export async function exportProjectZip(project: Project): Promise<void> {
     }
   }
   const main = project.files.find((f) => f.id === project.mainFileId);
-  if (main) folder.file("README.txt", `Main file: ${main.name}\n\nOpen this project in OpenLaTeX (https://github.com/openlatex/openlatex) or any LaTeX editor.\n`);
+  if (main) folder.file("README.txt", `Main file: ${main.name}\n\nOpen this project in OpenLaTeX (https://github.com/prashantjagtap2909/openlatex) or any LaTeX editor.\n`);
   const blob = await zip.generateAsync({ type: "blob" });
   downloadBlob(blob, `${project.name.replace(/\s+/g, "-").toLowerCase()}.zip`);
 }

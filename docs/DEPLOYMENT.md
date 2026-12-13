@@ -15,10 +15,13 @@ Serve `out/` with any static file server, e.g.:
 
 - **Vercel / Netlify / Cloudflare Pages** - point the platform at the
   repo; build command `npm run build`, output directory `out`.
-- **GitHub Pages** - publish the `out/` directory (use the
-  `actions/deploy-pages` workflow or commit `out/` to a `gh-pages`
-  branch). Routes are folder-style (`/projects/` → `projects/index.html`)
-  thanks to `trailingSlash: true`, so plain static hosting works.
+- **GitHub Pages** — this repository publishes at
+  https://prashantjagtap2909.github.io/openlatex/ via the included
+  `.github/workflows/deploy-pages.yml` workflow (enable it once in
+  Settings → Pages → Source: GitHub Actions). Routes are folder-style
+  (`/projects/` → `projects/index.html`) thanks to `trailingSlash: true`,
+  and the workflow sets `NEXT_PUBLIC_BASE_PATH=/openlatex` automatically
+  for the project-site sub-path.
 - **Nginx / Caddy / Apache** - point the document root at `out/` and
   serve directory indexes; no rewrite rules are required.
 

@@ -7,8 +7,8 @@ authors:
     given-names: OpenLaTeX contributors
 version: 1.0.0
 date-released: 2026-12-13
-url: https://github.com/openlatex/openlatex
-repository-code: https://github.com/openlatex/openlatex
+url: https://github.com/prashantjagtap2909/openlatex
+repository-code: https://github.com/prashantjagtap2909/openlatex
 license: MIT
 abstract: >-
   A free, open-source, frontend-only LaTeX editor that runs entirely

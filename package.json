@@ -6,11 +6,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/openlatex/openlatex.git"
+    "url": "https://github.com/prashantjagtap2909/openlatex.git"
   },
-  "homepage": "https://github.com/openlatex/openlatex#readme",
+  "homepage": "https://github.com/prashantjagtap2909/openlatex#readme",
   "bugs": {
-    "url": "https://github.com/openlatex/openlatex/issues"
+    "url": "https://github.com/prashantjagtap2909/openlatex/issues"
   },
   "scripts": {
     "dev": "next dev",
